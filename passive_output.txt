@@ -1,0 +1,12 @@
+Fixed reciprocal dimer: amplitude linewidth gamma=1, signal strength v=1.
+  g=1.0000000  optimal |w|=0.0000000  QFI/photon=64.000000000  derivative error=6.40e-11
+  g=1.0001000  optimal |w|=0.0000000  QFI/photon=63.974406399  derivative error=6.40e-11
+  g=1.1000000  optimal |w|=0.0000000  QFI/photon=43.712861143  derivative error=3.61e-11
+  g=1.4142136  optimal |w|=0.0000000  QFI/photon=16.000000000  derivative error=1.39e-10
+  g=2.0000000  optimal |w|=1.4142136  QFI/photon=7.111111111  derivative error=3.12e-11
+  g=3.0000000  optimal |w|=2.6457513  QFI/photon=5.062500000  derivative error=1.71e-10
+  EP order 2: QFI/photon=64.00000000, direct derivative error=6.40e-11, split QFI/photon=59.00882956
+  EP order 3: QFI/photon=144.00000000, direct derivative error=2.16e-10, split QFI/photon=119.52327616
+  EP order 4: QFI/photon=256.00000000, direct derivative error=5.12e-10, split QFI/photon=176.73265728
+  EP order 7: QFI/photon=784.00000000, direct derivative error=2.74e-09, split QFI/photon=129.88935848
+  two-port check: 391 calibrated inputs, time-delay trace error=0.00e+00, signal derivative error=1.40e-10

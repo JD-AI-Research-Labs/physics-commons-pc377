@@ -1,0 +1,8 @@
+kappa=0 continuous-time QFI (squared gain 2.8): 21.678706073
+kappa=0 continuous-time QFI (squared gain 5.6): 37.710748720
+kappa=0, 20 bins: EP/diagonal QFI 21.639676313/37.632689200, fixed phase difference 0.00e+00
+  40 sampled couplings: largest QFI 36.066721650
+  occupations EP/diagonal 9.004800000/3.360000000, monitored zero-force photons in both 3.360000000
+kappa=0.31, 20 bins: EP/diagonal QFI 9.047995219/11.278303907, fixed phase difference 0.00e+00
+  40 sampled couplings: largest QFI 11.188991065
+  occupations EP/diagonal 3.982204473/1.748139689, monitored zero-force photons in both 3.360000000

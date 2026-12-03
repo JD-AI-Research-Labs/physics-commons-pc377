@@ -1,0 +1,4 @@
+mixed-qubit observable certificate agrees with analytic QFI 0.67520653
+fixed calibration finite pulse QFI: EP 0.88269813, ordinary 0.75566029
+uncalibrated ordinary gain 3: 6.80094263, ratio 9.000000
+lossless phase at mean energy 1: QFI 8, 116 and 1196 for cutoffs 3, 30 and 300

@@ -1,0 +1,4 @@
+Finite difference of full perturbed constant-pulse response: 4 checks
+ 60 time cells, optimized QFI/N for d=0,.08,.7,2: 1.1530484, 1.1472533, 0.7909093, 0.0997526
+120 time cells, optimized QFI/N for d=0,.08,.7,2: 1.1532321, 1.1474357, 0.7910290, 0.0998284
+240 time cells, optimized QFI/N for d=0,.08,.7,2: 1.1532780, 1.1474813, 0.7910590, 0.0998473

@@ -1,0 +1,11 @@
+# Arbeitsprotokoll · PC-377
+
+## 2. Dezember 2026
+
+- Aktuelle Anleitung und beide Kataloge abgerufen. Der Katalog sieht Expertenbegutachtung vor. Im offiziellen Repository ergab die Suche in Issues und Kommentaren keinen Treffer für PC-377.
+
+- Die vier Primärarbeiten im Aufgabenkatalog geprüft. Die Ausgangsphotonen, internen Anregungen und Abklingraten sind in den einzelnen Experimenten unterschiedlich normiert. Den kalibrierten Signaloperator und die ausgeblendeten optischen Ausgänge deshalb für jeden Vergleich ausdrücklich angegeben.
+- Ein notwendiges und hinreichendes Kriterium für die erreichbare Information aus dem Ausgangszustand und seiner Änderung formuliert. Gaußsche Feldzustände mit Korrelationen und gemischte endliche Zustände ausdrücklich behandelt. Eine Approximationsaussage erklärt, warum ein optimaler außergewöhnlicher Punkt häufig einen beliebig kleinen Abstand zum besten gewöhnlichen Sensor hat.
+- Eine passive Kaskade für Pulse endlicher Dauer sowie den scharfen stationären Mehrmodenvergleich berechnet. Beim Reservoirsensor von Wang und Kollegen liefert ein diagonalisierbarer Regler denselben Homodyn-Messverlauf. Die optimale Auslese, das Ausgangsrauschen und die interne Anregung des Vergleichsgeräts separat bestimmt.
+- Unabhängige Prüfung der zeitabhängigen Übertragung, der Streuphasen, der Gleichheitsbedingungen bei stationären Wellen, des Rangwechsels und des Reservoirrauschens. Zwölf Werte der Pulsrechnung zusätzlich mit einer unabhängigen Singulärwertzerlegung kontrolliert. Die stationäre Schranke setzt positive Signal- und Probenstärke voraus. Quantenergebnisse für einen positiven Signaloperator und genau m Photonen sind als solche gekennzeichnet.
+- Im Schlussaudit die endliche Vergleichsrechnung auf sämtliche Quantensonden erweitert. Die freie Phase der unzugänglichen Vakuum-Umgebung liefert eine Schranke bei festem mittlerem Photonenbudget. Bei ganzzahliger Eingangsbesetzung erreicht einfaches Photonenzählen diese Schranke am außergewöhnlichen Punkt. Die numerische Binomialverteilung und die Mischung für gebrochene mittlere Besetzung reproduziert. Alle fünf Programme neu gestartet und bytegenau mit ihren gespeicherten Ausgaben verglichen (278, 1010, 349, 1123, 608 Bytes). Alle lokalen Materiallinks geprüft.

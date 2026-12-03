@@ -1,0 +1,15 @@
+Correlated two-mode QFI 0.8433302808, independent Williamson answer 0.8433302808; only first mode 0.6933322925.
+Pure squeezing tangent QFI 2. Thermal opening n=t^2: QFI at 0 is 0, at .001 is 3.99999600.
+q=+0.0: accessible coherent QFI 1.826883477
+q=+0.1: accessible coherent QFI 1.820034098
+q=+0.8: accessible coherent QFI 1.432454111
+q=+1.7: accessible coherent QFI 0.585445528
+q=-2.1: accessible coherent QFI 0.316231630
+Derivative discrepancy 3.82e-11. Certified QFI supremum upper bound for |q| >= 0.8: 1.707076536; EP 1.826883477.
+N=2, q=+0.0: photon-counting FI 2.087700321; all-probe upper bound 2.087700321.
+N=2, q=+0.1: photon-counting FI 2.064297789; all-probe upper bound 2.079873084.
+N=2, q=+0.8: photon-counting FI 0.987138993; all-probe upper bound 1.636959853.
+N=2, q=+1.7: photon-counting FI 0.036310569; all-probe upper bound 0.669027243.
+N=2, q=-2.1: photon-counting FI 0.000962851; all-probe upper bound 0.361378754.
+Flagged mixture at N=2.375: count FI 2.479144131, bound 2.479144131.
+PASS
